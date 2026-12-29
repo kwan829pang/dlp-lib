@@ -1,0 +1,14 @@
+[package]
+name = "dlp_logic_wasm"
+version = "0.1.0"
+edition = "2021"
+description = "General-use WASM C ABI for the dlp_logic engine"
+license = "MIT"
+
+[lib]
+name = "dlp_logic_wasm"
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[dependencies]
+dlp_logic = { path = "../dlp_logic" }

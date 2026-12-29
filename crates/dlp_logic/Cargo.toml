@@ -1,0 +1,20 @@
+[package]
+name = "dlp_logic"
+version = "0.1.0"
+edition = "2021"
+description = "Keyword-keyed printable-ASCII DLP obfuscation engine"
+license = "MIT"
+
+[features]
+default = []
+cli = []
+
+[lib]
+name = "dlp_logic"
+crate-type = ["rlib"]
+path = "src/lib.rs"
+
+[[bin]]
+name = "dlp_logic"
+path = "src/bin/dlp_logic.rs"
+required-features = ["cli"]

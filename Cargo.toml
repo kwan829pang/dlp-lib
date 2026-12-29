@@ -1,0 +1,4 @@
+[workspace]
+members = ["crates/dlp_logic", "crates/dlp_logic_wasm"]
+exclude = ["example/server", "example/rust-embed"]
+resolver = "2"
