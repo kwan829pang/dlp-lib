@@ -1,0 +1,8 @@
+[package]
+name = "dlp_example_rust_embed"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+dlp_logic = { path = "../../crates/dlp_logic" }
